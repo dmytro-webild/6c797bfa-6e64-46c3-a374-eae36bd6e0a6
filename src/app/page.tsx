@@ -9,7 +9,7 @@ import HeroSplit from '@/components/sections/hero/HeroSplit';
 import MetricCardOne from '@/components/sections/metrics/MetricCardOne';
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
 import PricingCardEight from '@/components/sections/pricing/PricingCardEight';
-import TeamCardOne from '@/components/sections/team/TeamCardOne';
+import TeamCardTwo from '@/components/sections/team/TeamCardTwo';
 import TextAbout from '@/components/sections/about/TextAbout';
 import { Award, DollarSign, Laptop, Phone, Shield, Star, TrendingUp } from "lucide-react";
 
@@ -113,15 +113,15 @@ export default function LandingPage() {
         </div>
 
         <div id="team" data-section="team">
-          <TeamCardOne
-            animationType="slide-up"
+          <TeamCardTwo
+            animationType="blur-reveal"
             textboxLayout="split"
-            gridVariant="uniform-all-items-equal"
+            gridVariant="one-large-left-three-stacked-right"
             useInvertedBackground={false}
             members={[
-              { id: "t1", name: "Michael Maloney", role: "Director", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/professional-headshot-of-a-successful-sa-1776477806821-51cf0d35.png" },
-              { id: "t2", name: "Top Producer", role: "Lead Mentor", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/professional-headshot-of-a-team-mentor-c-1776477814942-eeecf2d1.png" },
-              { id: "t3", name: "Sales Expert", role: "Closing Specialist", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/professional-headshot-of-a-top-producing-1776477823206-78067cb9.png" },
+              { id: "t1", name: "Michael Maloney", role: "Director", description: "Founder of Generation Next with years of virtual sales leadership experience.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/professional-headshot-of-a-successful-sa-1776477806821-51cf0d35.png" },
+              { id: "t2", name: "Top Producer", role: "Lead Mentor", description: "Specialist in scaling agent earnings through proven virtual sales strategies.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/professional-headshot-of-a-team-mentor-c-1776477814942-eeecf2d1.png" },
+              { id: "t3", name: "Sales Expert", role: "Closing Specialist", description: "Expert at closing high-value insurance cases entirely online.", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/professional-headshot-of-a-top-producing-1776477823206-78067cb9.png" },
             ]}
             title="Why Agents Join Generation Next"
             description="Join a proven sales organization powered by Family First Life with dedicated training and mentorship."
