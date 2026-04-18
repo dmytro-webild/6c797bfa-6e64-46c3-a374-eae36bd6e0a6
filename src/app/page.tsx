@@ -143,6 +143,10 @@ export default function LandingPage() {
           />
         </div>
 
+        <div id="carrier-logos" data-section="carrier-logos" className="w-full flex justify-center py-20">
+            <img src="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/uploaded-1776483145155-utuxvp06.png" alt="Insurance Carriers" className="max-w-4xl w-full h-auto px-4" />
+        </div>
+
         <div id="contact" data-section="contact">
           <ContactCTA
             useInvertedBackground={false}
