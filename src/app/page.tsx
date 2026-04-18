@@ -69,7 +69,7 @@ export default function LandingPage() {
           href: "#about",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/futuristic-3d-income-dashboard-interface-1776477771783-b5753008.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/futuristic-3d-income-dashboard-interface-1776477771783-b5753008.png?_wi=1"
       imageAlt="Futuristic 3D income dashboard interface with neon green graphs and financial data on a dark charcoa"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -193,7 +193,7 @@ export default function LandingPage() {
           description: "Speak with families who have already requested coverage, ensuring warm conversations.",
           bentoComponent: "reveal-icon",
           icon: Phone,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/futuristic-3d-income-dashboard-interface-1776477771783-b5753008.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/futuristic-3d-income-dashboard-interface-1776477771783-b5753008.png?_wi=2",
           imageAlt: "Neon green shield icon, abstract geometric style, dark background, glowing edges.",
         },
         {
