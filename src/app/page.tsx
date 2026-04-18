@@ -59,7 +59,7 @@ export default function LandingPage() {
               { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/uploaded-1776483434865-3igizd1f.jpg", alt: "Sales Agent 4" },
               { src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CV1p6moMxc2HaAeVg3cKHU48Fe/uploaded-1776483447799-vr14x3b3.jpg", alt: "Sales Agent 5" },
             ]}
-            avatarText="Join 500+ successful agents"
+            avatarText="Join 100+ successful agents"
             marqueeItems={[
               { type: "text", text: "100% Warm Leads" },
               { type: "text", text: "No Cold Calling" },
