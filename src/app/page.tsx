@@ -43,7 +43,7 @@ export default function LandingPage() {
           <HeroSplit
             background={{ variant: "glowing-orb" }}
             title="A Remote Insurance Sales System Producing $800,000+ Per Month"
-            description="Join Generation Next — a virtual sales team powered by Family First Life helping agents earn $10K+ per month using warm insurance leads. No cold calling required."
+            description="Join Generation Next — a virtual sales team powered by Family First Life helping agents earn $10K+ per month working from home. No cold calling."
             buttons={[
               { text: "Book Your Spot for the Monday 7:30 PM Overview", href: "https://calendly.com/michaelmaloney-familyfirstlife-insurance" },
               { text: "See How It Works", href: "#about" },
