@@ -19,6 +19,7 @@ export const metadata: Metadata = {
   },
 };
 
+
 const publicSans = Public_Sans({
   variable: "--font-public-sans",
   subsets: ["latin"],
